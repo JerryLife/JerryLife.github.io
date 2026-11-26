@@ -5,6 +5,9 @@ entries:
   - year: 2027
     name: ICLR
     role: Area Chair
+  - year: 2027
+    name: ICML
+    role: Area Chair
   - year: 2026
     name: ACL Rolling Review (ARR)
     role: Area Chair

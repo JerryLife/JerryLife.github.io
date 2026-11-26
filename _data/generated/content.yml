@@ -24,7 +24,7 @@ profile:
       He](https://www.comp.nus.edu.sg/~hebs/), and my B.Eng. from Huazhong University
       of Science and Technology in 2019. My work has appeared at leading venues in
       machine learning, databases, and data mining, such as NeurIPS, ICLR, SIGMOD,
-      KDD, and ACL. I serve as an Area Chair (AC) for ICLR and ACL Rolling Review
+      KDD, and ACL. I serve as an Area Chair for ICLR, ICML, and ACL Rolling Review
       (ARR).
 
 
@@ -128,6 +128,9 @@ service:
     - year: '2027'
       items:
       - name: ICLR
+        role: Area Chair
+        url: ''
+      - name: ICML
         role: Area Chair
         url: ''
     - year: '2026'
@@ -402,8 +405,8 @@ cv:
       learning, multi-agent systems, and the two-way relationship between AI and psychology.
       My work has appeared in NeurIPS, ICLR, SIGMOD, KDD, and ACL, with two ICLR 2026
       Oral papers, a SIGMOD 2023 Honorable Mention for Best Artifact, and 3000+ Google
-      Scholar citations. I serve as an Area Chair for ICLR 2027 and ACL Rolling Review
-      (ARR).
+      Scholar citations. I serve as an Area Chair for ICLR, ICML, and ACL Rolling
+      Review (ARR).
   research_impact:
     schema_version: 1
     title: Research Impact
@@ -1020,6 +1023,9 @@ cv:
       - year: '2027'
         items:
         - name: ICLR
+          role: Area Chair
+          url: ''
+        - name: ICML
           role: Area Chair
           url: ''
       - year: '2026'
